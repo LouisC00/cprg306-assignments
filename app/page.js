@@ -13,6 +13,9 @@ export default function Page() {
       <li>
         <Link href="/week-4" className="text-white">Week 4 Assignment</Link>
       </li>
+      <li>
+        <Link href="/week-5" className="text-white">Week 5 Assignment</Link>
+      </li>
     </main>
   )
 }
