@@ -18,11 +18,7 @@ export default function NewItem() {
   const handleSubmit = (e) => {
     e.preventDefault();
 
-    const newItem = {
-      name: name,
-      quantity: quantity,
-      category: category,
-    };
+    const newItem = { name, quantity, category };
 
     console.log(newItem);
 
