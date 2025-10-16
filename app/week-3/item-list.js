@@ -17,15 +17,17 @@ export default function ItemList() {
   ]
 
   return (
-    <ul className="space-y-3">
-      {items.map((item) => (
-        <Item 
-          key={item.name}
-          name={item.name}
-          quantity={item.quantity}
-          category={item.category}
-        />
-      ))}
-    </ul>
+    <div className="w-full max-w-md">
+      <ul className="space-y-3">
+        {items.map((item) => (
+          <Item 
+            key={item.name}
+            name={item.name}
+            quantity={item.quantity}
+            category={item.category}
+          />
+        ))}
+      </ul>
+    </div>
   )
 }
